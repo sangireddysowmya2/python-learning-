@@ -1,24 +1,13 @@
-name = input("Enter your name: ")
+# Student Marks Calculator
 
-m1 = int(input("Enter marks in Subject 1: "))
-m2 = int(input("Enter marks in Subject 2: "))
-m3 = int(input("Enter marks in Subject 3: "))
+A simple Python project that calculates a student's total marks,
+average, and grade based on three subjects.
 
-total = m1 + m2 + m3
-average = total / 3
+## Features
+- Accepts student name
+- Takes marks for three subjects
+- Calculates total and average
+- Assigns grade based on average
 
-print("\n--- Student Result ---")
-print("Name:", name)
-print("Total Marks:", total)
-print("Average:", average)
-
-if average >= 90:
-    print("Grade: A")
-elif average >= 75:
-    print("Grade: B")
-elif average >= 60:
-    print("Grade: C")
-elif average >= 50:
-    print("Grade: D")
-else:
-    print("Grade: Fail")
+## Language
+Python
